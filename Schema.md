@@ -1,1 +1,114 @@
-Schema sample
+## Articles
+
+| Column        | Type          | Details  |
+| ------------- |:-------------:| -----:|
+| id | integer |not null, primary key
+| title      | string | not null |
+| body      | string      |   not null |
+| user_id  | integer     |    not null |
+| created_at| dateTime | not null
+| update_at | dateTime | not null
+
+- belongs_to user
+- has_many comments
+- has_many likes
+- has_many steps
+- has_many images
+- has_many videos
+
+	
+
+## User
+
+| Column        | Type          | Details  |
+| ------------- |:-------------:| -----:|
+| id | integer |not null, primary key
+| username      | string | not null |
+| email      | string      |   not null |
+| password_digest | string | not null
+| session_token | string | not null 
+| created_at| dateTime | not null
+| update_at | dateTime | not null
+
+- has_many articles
+- has_many comments
+- has_many liked_articles
+
+
+
+
+
+## Comments
+
+| Column        | Type          | Details  |
+| ------------- |:-------------:| -----:|
+| id | integer |not null, primary key
+| body | string | not null|
+| user_id | integer | not null|
+| article_id | integer | not null
+| created_at| dateTime | not null
+| update_at | dateTime | not null
+
+- belongs_to user
+- belongs_to article
+
+
+
+
+## Steps
+
+| Column        | Type          | Details  |
+| ------------- |:-------------:| -----:|
+| id | integer |not null, primary key
+| title| string | not null |
+| body | string | not null|
+| article_id | integer | not null|
+| created_at| dateTime | not null
+| update_at | dateTime | not null
+
+- belongs_to article
+- has_many pictures
+- has_many videos
+
+
+## Pictures
+
+| Column        | Type          | Details  |
+| ------------- |:-------------:| -----:|
+| id | integer |not null, primary key|
+| image_url | string | not null
+| article_id | integer | not_null
+| step_id | integer | not_null
+| created_at| dateTime | not null
+| update_at | dateTime | not null
+
+- belongs_to article
+- belongs_to step
+
+## Favorites
+
+| Column        | Type          | Details  |
+| ------------- |:-------------:| -----:|
+| id | integer |not null, primary key|
+| article_id | integer | not null
+| user_id | integer | not null
+| created_at| dateTime | not null
+| update_at | dateTime | not null
+
+- belongs_to article
+- belongs_to user
+
+## Videos
+
+| Column        | Type          | Details  |
+| ------------- |:-------------:| -----:|
+| id | integer |not null, primary key|
+| video_url | string | not null
+| article_id | integer | not null
+| step_id | integer | not null
+
+- belongs_to article
+- belongs_to step
+	
+
+
