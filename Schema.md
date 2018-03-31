@@ -11,7 +11,7 @@
 
 - belongs_to user
 - has_many comments
-- has_many likes
+- has_many favorites
 - has_many steps
 - has_many images
 - has_many videos
