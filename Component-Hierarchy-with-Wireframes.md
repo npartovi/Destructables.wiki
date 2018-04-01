@@ -5,7 +5,6 @@
     * `NavBar`
     * `MainContent`
     * `Footer`
-![](https://imgur.com/a7FqQ4T)
 
 ## NavBar
 
@@ -14,8 +13,13 @@
   * `SessionButtonsContainer`
     * `SessionButtons`
   * `Link to create article Button`
-  * `UserIcon component`
+  * `UserIcon component` - when loggedin
     * `UserImg + UserName`
+    * logout button 
+
+
+![](https://i.imgur.com/a7FqQ4T.png)
+![](https://i.imgur.com/uZ57sXx.png)
 
 ## Main Content
 * `MainArticleContainer`
