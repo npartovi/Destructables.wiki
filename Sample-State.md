@@ -1,4 +1,4 @@
-{
+```{
 	entities:{
 		articles:{
 			1: {
@@ -48,4 +48,4 @@
 			username: "guest"
 		}
 	}
-}
+}```
