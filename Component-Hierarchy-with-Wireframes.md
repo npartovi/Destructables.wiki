@@ -5,6 +5,7 @@
     * `NavBar`
     * `MainContent`
     * `Footer`
+![](https://imgur.com/a7FqQ4T)
 
 ## NavBar
 
