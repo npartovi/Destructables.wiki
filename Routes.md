@@ -1,4 +1,4 @@
-API ROUTES
+## API ROUTES
 
 ## Users
 
@@ -65,7 +65,8 @@ API ROUTES
 
 ## Front End Routes
 
-`/ home page`
+`/`
+  * render home page
 
 `/signup`
   * render signup form
