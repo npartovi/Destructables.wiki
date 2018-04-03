@@ -1,7 +1,5 @@
 Welcome to the Destructables wiki!
 
-Welcome to the Destructable_Full_Stack wiki!
-
 # Destructables Design Documents
 
 * [MVP List](https://github.com/npartovi/Destructables/wiki/MVP-List)
