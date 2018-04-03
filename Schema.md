@@ -25,6 +25,7 @@
 | id | integer |not null, primary key
 | username      | string | not null, unique, indexed |
 | email      | string      |   not null, unique, indexed |
+| profile_img| string| |
 | password_digest | string | not null
 | session_token | string | not null, unique, indexed| 
 | created_at| dateTime | not null
