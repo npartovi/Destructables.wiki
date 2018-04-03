@@ -9,6 +9,11 @@ Destructable, a Instructable clone, is a website that allows users to share and 
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating chirps & likes)
 
+### For all features:
+* Adequate styling
+* Smooth, bug-free navigation
+* Seeded with info to demonstrate this feature
+
 ### 3. Articles
 * Logged in users can create articles
 * Users can view articles
