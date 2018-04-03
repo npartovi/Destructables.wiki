@@ -42,7 +42,7 @@
 
 ## Steps
 
-`POST /api/steps`
+`POST /api/article/:id/steps`
   * creates a new step
 
 `PATCH /api/steps/:id`
