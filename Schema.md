@@ -5,10 +5,12 @@
 | id | integer |not null, primary key
 | title      | string | not null, unique,indexed |
 | body      | string      |   not null |
+| img_url| string| not null|
 | user_id  | integer     |    not null, indexed, foreign_key |
 | created_at| dateTime | not null
 | update_at | dateTime | not null
 
+- index on `[:user_id, :title], unique: true`
 - belongs_to user
 - has_many comments
 - has_many favorites
@@ -80,7 +82,7 @@
 | id | integer |not null, primary key|
 | image_url | string | not null, indexed
 | article_id | integer | not_null, indexed, foreign_key
-| step_id | integer | not_null, indexed, foreign_key
+| step_id | integer | indexed, foreign_key, optional|
 | created_at| dateTime | not null
 | update_at | dateTime | not null
 
@@ -97,6 +99,7 @@
 | created_at| dateTime | not null
 | update_at | dateTime | not null
 
+- index on `[:article_id, :user_id], unique: true`
 - belongs_to article
 - belongs_to user
 
@@ -107,7 +110,7 @@
 | id | integer |not null, primary key|
 | video_url | string | not null
 | article_id | integer | not null, indexed, foreign_key
-| step_id | integer | not null, indexed, foreign_key
+| step_id | integer | indexed, foreign_key, optional
 
 - belongs_to article
 - belongs_to step
