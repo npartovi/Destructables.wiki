@@ -42,9 +42,6 @@
 
 ## Steps
 
-`GET /api/articles/:id/steps_ids`
-  * gets the steps written for a article
-
 `POST /api/steps`
   * creates a new step
 
@@ -55,9 +52,6 @@
   * deletes a step
 
 ## Comments
-
-`GET /api/comments/:id`
-  * retrieve comments based on id
 
 `POST /api/comments`
   * creates a new comment
