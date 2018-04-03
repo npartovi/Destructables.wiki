@@ -15,16 +15,16 @@ Destructable, a Instructable clone, is a website that allows users to share and 
 * Seeded with info to demonstrate this feature
 
 ### 3. Articles(04/06/2018, 2 days)
-* Logged in users can create articles
+* Logged in users can create/delete articles
 * Users can view articles
 * Logged in users can edit existing articles
 
 ### 4. Commenting on Articles(4/08/2018, 1 day)
 * Logged in users can comment on articles
-* Logged in users can edit comments
+* Logged in users can edit/delete comments
 
 ### 5. Adding photos and videos to Articles(4/09/2018 1 day)
-* Logged in users can add photos and videos to their articles
+* Logged in users can add/delete photos and videos to their articles
 * Users will be able to view photos and videos for articles
 
 ### 6. Searching Articles by keyword(4/10/2018 2 days)
