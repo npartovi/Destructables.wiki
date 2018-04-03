@@ -30,19 +30,22 @@
 `GET /api/articles/:id` 
   * returns specific article and relevant information
 
-`POST /api/article` 
+`GET /api/articles/:id/steps`
+  * returns the steps for a specific article
+
+`POST /api/articles` 
   * creates a new article
 
-`PATCH /api/article/:id` 
+`PATCH /api/articles/:id` 
   * edits an existing article
 
-`DELETE /api/article/:id` 
+`DELETE /api/articles/:id` 
   * deletes a article based on id
 
 
 ## Steps
 
-`POST /api/article/:id/steps`
+`POST /api/articles/:id/steps`
   * creates a new step
 
 `PATCH /api/steps/:id`
