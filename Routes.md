@@ -65,6 +65,9 @@
 `PATCH /api/comments/:id`
   * edits a comment based on id
 
+`DELETE /api/comments/:id`
+  * deletes a comment based on id
+
 
 ## Front End Routes
 
