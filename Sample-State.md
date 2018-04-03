@@ -1,4 +1,4 @@
-```{
+```JS{
 	entities:{
 		articles:{
 			1: {
