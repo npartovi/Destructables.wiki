@@ -5,7 +5,7 @@
 | id | integer |not null, primary key
 | title      | string | not null, unique,indexed |
 | body      | string      |   not null |
-| user_id  | integer     |    not null |
+| user_id  | integer     |    not null, indexed |
 | created_at| dateTime | not null
 | update_at | dateTime | not null
 
