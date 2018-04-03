@@ -2,34 +2,34 @@
 
 Destructable, a Instructable clone, is a website that allows users to share and create their own instructions on everything from dismantling various electronic equipment to instructions on destroying other objects.
 
-## 1. Hosting On Heroku (04/03/2018)
+### 1. Hosting On Heroku (04/03/2018)
 
-## 2. New account creation, login, and guest/demo login (04/04/2018, 2 days)
+### 2. New account creation, login, and guest/demo login (04/04/2018, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating chirps & likes)
 
-## 3. Articles
+### 3. Articles
 * Logged in users can create articles
 * Users can view articles
 * Logged in users can edit existing articles
 
-## 4. Commenting on Articles
+### 4. Commenting on Articles
 * Logged in users can comment on articles
 * Logged in users can edit comments
 
-## 5. Adding photos and videos to Articles
+### 5. Adding photos and videos to Articles
 * Logged in users can add photos and videos to their articles
 * Users will be able to view photos and videos for articles
 
-## 6. Searching Articles by keyword
+### 6. Searching Articles by keyword
 * Users will be able to search for articles based on keywords
 
-## 7. Liking Articles
+### 7. Liking Articles
 * Logged in users will be able to like articles
 * articles will display like count
 
-## Bonus Features
+### Bonus Features
 
 * Bonus: Featured project channels
 * Bonus: Google Auth, Facebook Auth, Github Auth, Twitter Auth
