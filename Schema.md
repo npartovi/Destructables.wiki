@@ -15,8 +15,7 @@
 - has_many comments
 - has_many favorites
 - has_many steps
-- has_many images
-- has_many videos
+- has_many medias
 
 	
 
@@ -27,7 +26,7 @@
 | id | integer |not null, primary key
 | username      | string | not null, unique, indexed |
 | email      | string      |   not null, unique, indexed |
-| profile_img| string| |
+| profile_img| string|not null |
 | password_digest | string | not null
 | session_token | string | not null, unique, indexed| 
 | created_at| dateTime | not null
@@ -71,18 +70,19 @@
 | update_at | dateTime | not null
 
 - belongs_to article
-- has_many pictures
-- has_many videos
+- has_one media
 
 
-## Pictures
+
+## Medias
 
 | Column        | Type          | Details  |
 | ------------- |:-------------:| -----:|
 | id | integer |not null, primary key|
-| image_url | string | not null, indexed
+| media_url | string | not null, indexed
+| media_type| string | not null, range|
 | article_id | integer | not_null, indexed, foreign_key
-| step_id | integer | indexed, foreign_key, optional|
+| step_id | integer | not null, indexed, foreign_key, unique|
 | created_at| dateTime | not null
 | update_at | dateTime | not null
 
@@ -103,17 +103,6 @@
 - belongs_to article
 - belongs_to user
 
-## Videos
 
-| Column        | Type          | Details  |
-| ------------- |:-------------:| -----:|
-| id | integer |not null, primary key|
-| video_url | string | not null
-| article_id | integer | not null, indexed, foreign_key
-| step_id | integer | indexed, foreign_key, optional
-
-- belongs_to article
-- belongs_to step
-	
 
 
