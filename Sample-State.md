@@ -20,6 +20,8 @@
       id: 1,
       username: "Guest",
       email: "Guest@gmail.com",
+      profile_img: "profile_img_url.png",
+
       },
     },
 
