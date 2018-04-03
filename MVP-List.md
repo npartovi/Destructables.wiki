@@ -29,7 +29,7 @@ Destructable, a Instructable clone, is a website that allows users to share and 
 * Logged in users will be able to like articles
 * articles will display like count
 
-## 8. Production README (04/13/2018, 0.5 days)
+### 8. Production README (04/13/2018, 0.5 days)
 
 ### Bonus Features
 
