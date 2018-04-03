@@ -61,6 +61,7 @@
 | Column        | Type          | Details  |
 | ------------- |:-------------:| -----:|
 | id | integer |not null, primary key
+| ord| integer |not null, unique|
 | title| string | not null |
 | body | string | not null|
 | article_id | integer | not null, indexed, foreign_key|
