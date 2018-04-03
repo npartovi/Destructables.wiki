@@ -30,13 +30,17 @@ Destructable, a Instructable clone, is a website that allows users to share and 
 ### 6. Searching Articles by keyword(4/10/2018 2 days)
 * Users will be able to search for articles based on keywords
 
-### 7. Liking Articles(4/12/2018 1 day)
-* Logged in users will be able to like articles
-* articles will display like count
-
-### 8. Production README (04/13/2018, 0.5 days)
+### 7. Production README (04/13/2018, 0.5 days)
 
 ### Bonus Features
 
-* Bonus: Featured project channels
-* Bonus: Google Auth, Facebook Auth, Github Auth, Twitter Auth
+ 
+## Liking Articles
+* Logged in users will be able to like articles
+* articles will display like count
+
+## Featured project channels
+ * Show List page of articles sorted by number of likes
+
+## OmniAuth
+  * Google Auth, Facebook Auth, Github Auth, Twitter Auth
