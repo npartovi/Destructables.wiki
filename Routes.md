@@ -1,3 +1,6 @@
+## HTML ROUTES
+`GET / StaticPagesController#root`
+
 ## API ROUTES
 
 ## Users
