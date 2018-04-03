@@ -45,7 +45,7 @@
 
 ## Steps
 
-`POST /api/articles/:id/steps`
+`POST /api/articles/:article_id/steps`
   * creates a new step
 
 `PATCH /api/steps/:id`
@@ -56,7 +56,7 @@
 
 ## Comments
 
-`POST /api/comments`
+`POST /api/articles/:article_id/comments`
   * creates a new comment
 
 `PATCH /api/comments/:id`
