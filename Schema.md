@@ -3,7 +3,7 @@
 | Column        | Type          | Details  |
 | ------------- |:-------------:| -----:|
 | id | integer |not null, primary key
-| title      | string | not null |
+| title      | string | not null, unique,indexed |
 | body      | string      |   not null |
 | user_id  | integer     |    not null |
 | created_at| dateTime | not null
@@ -23,10 +23,10 @@
 | Column        | Type          | Details  |
 | ------------- |:-------------:| -----:|
 | id | integer |not null, primary key
-| username      | string | not null |
-| email      | string      |   not null |
+| username      | string | not null, unique, indexed |
+| email      | string      |   not null, unique, indexed |
 | password_digest | string | not null
-| session_token | string | not null 
+| session_token | string | not null, unique, indexed| 
 | created_at| dateTime | not null
 | update_at | dateTime | not null
 
@@ -44,8 +44,8 @@
 | ------------- |:-------------:| -----:|
 | id | integer |not null, primary key
 | body | string | not null|
-| user_id | integer | not null|
-| article_id | integer | not null
+| user_id | integer | not null, indexed|
+| article_id | integer | not null, indexed|
 | created_at| dateTime | not null
 | update_at | dateTime | not null
 
@@ -62,7 +62,7 @@
 | id | integer |not null, primary key
 | title| string | not null |
 | body | string | not null|
-| article_id | integer | not null|
+| article_id | integer | not null, indexed|
 | created_at| dateTime | not null
 | update_at | dateTime | not null
 
@@ -76,9 +76,9 @@
 | Column        | Type          | Details  |
 | ------------- |:-------------:| -----:|
 | id | integer |not null, primary key|
-| image_url | string | not null
-| article_id | integer | not_null
-| step_id | integer | not_null
+| image_url | string | not null, indexed
+| article_id | integer | not_null, indexed
+| step_id | integer | not_null, indexed
 | created_at| dateTime | not null
 | update_at | dateTime | not null
 
@@ -90,8 +90,8 @@
 | Column        | Type          | Details  |
 | ------------- |:-------------:| -----:|
 | id | integer |not null, primary key|
-| article_id | integer | not null
-| user_id | integer | not null
+| article_id | integer | not null, indexed
+| user_id | integer | not null, indexed
 | created_at| dateTime | not null
 | update_at | dateTime | not null
 
@@ -104,7 +104,7 @@
 | ------------- |:-------------:| -----:|
 | id | integer |not null, primary key|
 | video_url | string | not null
-| article_id | integer | not null
+| article_id | integer | not null, indexed
 | step_id | integer | not null
 
 - belongs_to article
