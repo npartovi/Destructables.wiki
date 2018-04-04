@@ -11,6 +11,7 @@
 | `update_at` | dateTime | not null
 
 - index on `[:user_id, :title], unique: true`
+- `user_id` references `users`
 - belongs_to user
 - has_many comments
 - has_many favorites
@@ -19,7 +20,7 @@
 
 	
 
-## `User`
+## `Users`
 
 | Column        | Type          | Details  |
 | ------------- |:-------------:| -----:|
@@ -31,6 +32,7 @@
 | `session_token` | string | not null, unique, indexed| 
 | `created_at`| dateTime | not null
 | `update_at` | dateTime | not null
+
 
 - has_many articles
 - has_many comments
@@ -51,6 +53,8 @@
 | `created_at`| dateTime | not null
 | `update_at` | dateTime | not null
 
+- `user_id` references `users`
+- `article_id` references `articles`
 - belongs_to user
 - belongs_to article
 
@@ -69,6 +73,7 @@
 | `created_at`| dateTime | not null
 | `update_at` | dateTime | not null
 
+- `article_id` references `article`
 - belongs_to article
 - has_one media
 
@@ -86,6 +91,8 @@
 | `created_at`| dateTime | not null
 | `update_at` | dateTime | not null
 
+- `article_id` references `articles`
+- `step_id` references `steps`
 - belongs_to article
 - belongs_to step
 
@@ -99,6 +106,8 @@
 | `created_at`| dateTime | not null
 | `update_at` | dateTime | not null
 
+- `article_id` references `articles`
+- `user_id` references `users`
 - index on `[:article_id, :user_id], unique: true`
 - belongs_to article
 - belongs_to user
