@@ -30,9 +30,6 @@
 `GET /api/articles/:id` 
   * returns specific article and relevant information
 
-`GET /api/articles/:id/steps`
-  * returns the steps for a specific article
-
 `POST /api/articles` 
   * creates a new article
 
@@ -47,6 +44,9 @@
 
 `POST /api/articles/:article_id/steps`
   * creates a new step
+
+`GET /api/articles/:article_id/steps`
+  * returns the steps for a specific article
 
 `PATCH /api/steps/:id`
   * edits a step
