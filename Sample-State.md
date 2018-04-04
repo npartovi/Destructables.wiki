@@ -33,6 +33,18 @@
       articleId: 1
       }
     },
+    videos: {
+      1: {
+      id: 1,
+      videoUrl: "video1.mov"
+      }
+    },
+    images: {
+      3: {
+      id: 3,
+      imageUrl: "step1.png"
+     }
+    },
   },
 
   ui:{
@@ -53,6 +65,4 @@
     }
   }
 }
-
-
 ```
