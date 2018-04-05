@@ -34,16 +34,16 @@
     },
     medias: {
       3: {
-      id: 3,
-      mediaUrl: "step1.png"
-      articleId: 1
-      stepId: 2
+       id: 3,
+       mediaUrl: "step1.png"
+       articleId: 1
+       stepId: 2
       },
       4: {
-      id: 4,
-      mediaUrl: "video.mov"
-      articleId: 2
-      stepId:5
+       id: 4,
+       mediaUrl: "video.mov"
+       articleId: 2
+       stepId:5
       },
     },
   },
