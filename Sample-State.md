@@ -24,7 +24,6 @@
 
       },
     },
-
     comments: {
       3: {
       id: 3,
@@ -33,17 +32,19 @@
       articleId: 1
       }
     },
-    videos: {
-      1: {
-      id: 1,
-      videoUrl: "video1.mov"
-      }
-    },
-    images: {
+    medias: {
       3: {
       id: 3,
-      imageUrl: "step1.png"
-     }
+      mediaUrl: "step1.png"
+      articleId: 1
+      stepId: 2
+      },
+      4: {
+      id: 4,
+      mediaUrl: "video.mov"
+      articleId: 2
+      stepId:5
+      },
     },
   },
 
