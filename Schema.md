@@ -86,6 +86,7 @@
 | `id` | integer |not null, primary key|
 | `article_id` | integer | not_null, indexed, foreign_key
 | `step_id` | integer | not null, indexed, foreign_key, unique|
+| `media_url`| string | |
 | `created_at`| dateTime | not null
 | `update_at` | dateTime | not null
 
