@@ -84,8 +84,6 @@
 | Column        | Type          | Details  |
 | ------------- |:-------------:| -----:|
 | `id` | integer |not null, primary key|
-| `media_url` | string | not null, indexed
-| `media_type`| string | not null, range|
 | `article_id` | integer | not_null, indexed, foreign_key
 | `step_id` | integer | not null, indexed, foreign_key, unique|
 | `created_at`| dateTime | not null
